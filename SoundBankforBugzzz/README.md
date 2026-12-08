@@ -11,5 +11,5 @@
 <p>To use this sound bank at  <a href="https://estuary.mcmaster.ca/" target="_blank">Estuary</a><br>
 please type this syntax into the Estuary terminal as shown below:</p>
 
-<code> !reslist "https://nadialofaro.github.io/nadia-samples/repo.json" </code>
+<code> !reslist "https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" </code>
 
