@@ -1,4 +1,4 @@
-## Bugz In Progress
+## bugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugzbugz
 
 ***
 <p><em>Bugz in Progress</em> is a new media and performance group comprised of non-normative folks buzzing with excitement to find more of our own - to each our own, we recognize each other. We are interested in exploring through research-creation what might emerge when neurodivergent queers stand in defiance of hegemonic structures which otherwise enable the discrimination of those who are under-represented in our society. </p>
