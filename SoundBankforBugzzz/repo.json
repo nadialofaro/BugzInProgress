@@ -1,0 +1,29 @@
+[
+{ "url":"badaC0-10.0dB.wav", "type":"audio","bank":"bada","n":0},
+{ "url":"badaC1-11.5dB.wav", "type":"audio","bank":"bada","n":1},
+{ "url":"bassC0-2.8dB.wav", "type":"audio","bank":"bass","n":0},
+{ "url":"bassC1-0.9dB.wav", "type":"audio","bank":"bass","n":1},
+{ "url":"bees0-18.6dB.wav", "type":"audio","bank":"bees","n":0},
+{ "url":"cicada0-26.4dB.wav", "type":"audio","bank":"cicada","n":0},
+{ "url":"cicadas1-22.0dB.wav", "type":"audio","bank":"cicada","n":1},
+{ "url":"crickets1-25.6dB.wav", "type":"audio","bank":"crickets","n":0},
+{ "url":"crickets2-10.9dB.wav", "type":"audio","bank":"crickets","n":1},
+{ "url":"cricketsC0-27.1dB.wav", "type":"audio","bank":"crickets","n":2},
+{ "url":"glokenspielC0-8.2dB.wav", "type":"audio","bank":"glokenspiel","n":0},
+{ "url":"goC0-12.7dB.wav", "type":"audio","bank":"go","n":0},
+{ "url":"goC1-12.2dB.wav", "type":"audio","bank":"go","n":1},
+{ "url":"gtrC0-3.2dB.wav", "type":"audio","bank":"gtr","n":0},
+{ "url":"gtr_astralC0-13.8dB.wav", "type":"audio","bank":"gtr","n":1},
+{ "url":"gtr_riffC0-5.6dB.wav", "type":"audio","bank":"gtriff","n":0},
+{ "url":"gtr_riffC1-5.6dB.wav", "type":"audio","bank":"gtriff","n":1},
+{ "url":"gtrmoonC0-10.5dB.wav", "type":"audio","bank":"gtr","n":2},
+{ "url":"harpC0-1.6dB.wav", "type":"audio","bank":"harp","n":0},
+{ "url":"harpCmin0-6.8dB.wav", "type":"audio","bank":"harp","n":1},
+{ "url":"insect0-16.1dB.wav", "type":"audio","bank":"insect","n":0},
+{ "url":"sparkleC0-15.9dB.wav", "type":"audio","bank":"sparkle","n":0},
+{ "url":"sparkleC1-13.1dB.wav", "type":"audio","bank":"sparkle","n":1}
+
+
+
+  
+]
