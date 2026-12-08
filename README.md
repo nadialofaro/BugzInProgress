@@ -8,3 +8,5 @@ kat estacio aka Rice Weevil<br>
 nadia lofaro aka Orchid Mantis<br> 
 Emil Stoetzer aka Tiger Centipede</p>
 
+
+<p> [sound bank made by bugz for bugz](SoundBankforBugzzz/repo.json) </p>
