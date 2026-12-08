@@ -4,10 +4,10 @@
   we made thizzz sound bank <br>
   just for you </p>
   
-<p> you're welcome ;) </p>
+<p> you're welcome :D </p>
 
-<p> <a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" target="_blank">Sound Bank made for Bugzzzz</a> </p>
+<p> Please find the raw .json file for the <a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" target="_blank">Sound Bank made for Bugzzzz</a> here! </p>
 
-<p>To use this sound bank at **[EFF](https://estuary.mcmaster.ca/)**<br>
+<p>To use this sound bank at  <a href="https://estuary.mcmaster.ca/" target="_blank">Estuary</a><br>
 please write in the terminal this syntax as shown below:</p>
 
