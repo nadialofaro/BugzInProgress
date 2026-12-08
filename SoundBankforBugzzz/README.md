@@ -1,3 +1,3 @@
 ## sound bank made by bugz for bugz. 
-<p>you're welcome :) .</p>
+<p>you're welcome ;) </p>
 
