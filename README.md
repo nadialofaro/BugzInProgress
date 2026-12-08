@@ -9,6 +9,5 @@ nadia lofaro aka Orchid Mantis<br>
 Emil Stoetzer aka Tiger Centipede</p>
 
 
-<p> [sound bank made by bugz for bugz](https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json) </p>
 
 <a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" target="_blank">Sound Bank made for Bugzzzz</a>
