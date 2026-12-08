@@ -10,4 +10,4 @@ Emil Stoetzer aka Tiger Centipede</p>
 
 
 
-<a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz" target="_blank">Sound Bank made for Bugzzzz</a>
+<a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" target="_blank">Sound Bank made for Bugzzzz</a>
