@@ -9,5 +9,7 @@
 <p> Please find the raw .json file for the <a href="https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/SoundBankforBugzzz/repo.json" target="_blank">Sound Bank made for Bugzzzz</a> here! </p>
 
 <p>To use this sound bank at  <a href="https://estuary.mcmaster.ca/" target="_blank">Estuary</a><br>
-please write in the terminal this syntax as shown below:</p>
+please type this syntax into the Estuary terminal as shown below:</p>
+
+<p> '!reslist "https://nadialofaro.github.io/nadia-samples/repo.json"' </p>
 
