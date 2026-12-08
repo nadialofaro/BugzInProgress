@@ -16,6 +16,8 @@ https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/Vis
 
 https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/VisualBankforBugzzz/fun-funny.gif<br>
 
-https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/VisualBankforBugzzz/helpies.gif
+https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/VisualBankforBugzzz/helpies.gif <br>
+
+https://raw.githubusercontent.com/nadialofaro/BugzInProgress/refs/heads/main/VisualBankforBugzzz/bugz.png
 
 </p>
